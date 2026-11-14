@@ -27,6 +27,7 @@ Zuerst FitCoupon drucken und Bohrungen, Mutter und Gurt prüfen. Empfohlenes Sta
 
 - Für die Beschaffung zuerst `output/pdf/EINKAUFSLISTE_VISUELL_DE.pdf` öffnen: sechs Seiten mit Bildern, einfachen Erklärungen, Mengen und anklickbaren Bezugsquellen. Hauptteile, Labormaterial, offene Prüfpunkte und Alternativen sind getrennt; Alternativen stehen am Ende.
 - `EINKAUFSLISTE_DE.md` enthält dieselbe verständliche Gliederung in Textform. Nur fehlende und technisch freigegebene Teile beschaffen; ein Hauptteil und seine Alternative sind kein gemeinsamer Kauf.
+- Aktuelle Beschaffungsentscheidungen stehen in diesen beiden Einkaufsunterlagen: C9226 + geschützte TP4056 mit 1 A, RPROG nicht separat kaufen; Gurte 500 x 20 mm; PTC-Kauf zurückgestellt; 220-µF-Kondensator optional als Reserve mit Shoplink. Ältere Beschaffungsangaben in der Technikdokumentation oder JSON-Dateien sind kein zusätzlicher Einkaufsauftrag.
 - `output/pdf/TinyML_Technikdokumentation_DE.pdf`: acht Seiten mit Abmessungen, Befestigungskoordinaten, Versorgungsschaltung, USB-Betriebsarten, Beschaffung, Montage und Prüfungen. Die längere deutsche Übersetzung wurde auf acht statt sieben Seiten verteilt.
 - `content_de.json`: deutsche redaktionelle Quelldaten der ursprünglichen Technikdokumentation; für die Beschaffung die neue visuelle Einkaufsliste verwenden.
 - `shopping_list.json`: Beschaffungsliste in strukturierter Form.

@@ -2,7 +2,13 @@
 
 Die bebilderte Version ist [EINKAUFSLISTE_VISUELL_DE.pdf](output/pdf/EINKAUFSLISTE_VISUELL_DE.pdf).
 
-**Nicht alles auf einmal bestellen.** Bereits vorhandene Teile zählen mit. Ein Hauptteil und seine Alternative werden nicht gemeinsam benötigt. Preise und Bestand jeweils im Shop prüfen.
+**Bestellregel:** Hauptteile 01-06 und fehlendes Material 07-13 beschaffen. Nr. 09 gehört zum Prüfaufbau. Vorhandene Teile nicht doppelt kaufen. Nr. 14 zunächst zu Hause ausmessen. Nr. 15 zurückstellen, Nr. 16 optional als Reserve, Nr. 17 nicht separat kaufen.
+
+**Was bedeutete Laborbestand prüfen?** Die Sache wird gebraucht; falls sie zu Hause oder in der Uni-Werkstatt vorhanden ist, braucht ihr sie nicht nochmals zu kaufen. Wenn nichts vorhanden ist, die angegebene Menge beschaffen. Das war kein Hinweis auf eine technische Unverträglichkeit.
+
+**Gurte:** Gewählt sind 500 mm Länge x 20 mm Breite, also 50 x 2 cm. Zwei Gurte werden verwendet; der Shopbeutel enthält fünf. Die Länge wird über Öse und Klettverschluss eingestellt, nicht durch Dehnen.
+
+Ein Hauptteil und seine Alternative werden nicht gemeinsam benötigt. Preise und Bestand jeweils im Shop prüfen.
 
 ## 1. Hauptteile: Steuerung und Akku
 
@@ -32,12 +38,12 @@ Ausgewählt: GY-521. Die tatsächlich gelieferte Platine vor dem Gehäusedruck v
 
 ### 03 - LiPo-Akku - die Batterie
 
-**Status:** VOR BESTELLUNG LADUNG KLÄREN  
+**Status:** FÜR DIE HAUPTVARIANTE  
 **Menge:** 1 Stück
 
 Versorgt das Gerät ohne USB-Kabel.
 
-Ausgewählt: FliteZone C9226, 3,7 V / 1000 mAh. Zulässigen Ladestrom beim Hersteller bestätigen lassen.
+Gewählt: FliteZone C9226, 3,7 V / 1000 mAh. Händler Shamrock nennt 1 A maximalen Ladestrom; kein modellspezifisches Herstellerdatenblatt gefunden.
 
 [Produkt / Bezugsquelle](https://pichler.de/LiPo-Akku-FliteZone-1000-37V-BEC-JST)
 
@@ -47,12 +53,12 @@ Je Funktion genau ein Bauteil wählen. Alternativen stehen erst am Ende.
 
 ### 04 - TP4056 mit Schutz - die Ladeplatine
 
-**Status:** VOR BESTELLUNG LADUNG KLÄREN  
+**Status:** FÜR DIE HAUPTVARIANTE  
 **Menge:** 1 Modul
 
 Lädt den Akku über USB. Die gewählte Ausführung enthält zusätzlich Akkuschutz.
 
-Ausgewählt: makeroo USB-C, mit B+/B-/OUT+/OUT-. Werkseinstellung 1 A nicht ungeprüft für diesen Akku übernehmen.
+Gewählt: makeroo USB-C, B+/B-/OUT+/OUT-, Ladestrom 1 A. Kein zusätzlicher RPROG nötig. Strom und Erwärmung nach Erhalt prüfen; nur ausgeschaltet laden.
 
 [Produkt / Bezugsquelle](https://makeroo.de/products/3er-set-tp4056-5v-1a-usb-c-lademodul-18650-lithium-akkuladeboard-mit-schutzschaltung)
 
@@ -80,11 +86,11 @@ Ausgewählt: E-Switch 100DP1T1B1M1QEH. Der ursprüngliche SPDT mit drei Anschlü
 
 ## 3. Verbindungen und Isolierung
 
-Zuerst im FabLab nachsehen. Nur fehlendes Material beschaffen.
+Diese Materialien werden gebraucht. Vorhandenes verwenden, Fehlendes kaufen.
 
 ### 07 - BEC/JST-RCY-Gegenstück
 
-**Status:** LABORBESTAND PRÜFEN  
+**Status:** BENÖTIGT: NUR FEHLENDES KAUFEN  
 **Menge:** 1 passendes Kabel
 
 Damit lässt sich der Akku an die restliche Schaltung anschließen.
@@ -95,7 +101,7 @@ Zur roten Akku-Steckverbindung passend auswählen. Nicht mit JST-PH verwechseln;
 
 ### 08 - Flexible Litze - Kabel zum Löten
 
-**Status:** LABORBESTAND PRÜFEN  
+**Status:** BENÖTIGT: NUR FEHLENDES KAUFEN  
 **Menge:** Rot + Schwarz, je ca. 0,5 m
 
 Verbindet die Platinen in der tragbaren Baugruppe.
@@ -117,7 +123,7 @@ M-F und F-F mitnehmen, nicht nur M-M. Für den fertig getragenen Aufbau sind gel
 
 ### 10 - Schrumpfschlauch und Isolierband
 
-**Status:** LABORBESTAND PRÜFEN  
+**Status:** BENÖTIGT: NUR FEHLENDES KAUFEN  
 **Menge:** Kleine Restmengen reichen
 
 Deckt offene Lötstellen und Anschlüsse ab.
@@ -132,7 +138,7 @@ Die Mengen beziehen sich auf das vorhandene Gehäusemodell.
 
 ### 11 - Schrauben und Muttern
 
-**Status:** LABORBESTAND PRÜFEN  
+**Status:** BENÖTIGT: NUR FEHLENDES KAUFEN  
 **Menge:** Je 4: M2,5 x 8 + Mutter; M3 x 16 + Mutter
 
 Halten Platinenklemmen und Deckel fest.
@@ -143,18 +149,18 @@ M2,5-Mutter: SW5, Höhe 2 mm. M3-Mutter: SW5,5, Höhe 2,4 mm. M3-Schrauben ohne 
 
 ### 12 - Klettgurte für den Unterarm
 
-**Status:** LÄNGE VORHER MESSEN  
-**Menge:** 2 Gurte, 20 mm breit
+**Status:** KAUFEN: 500 x 20 MM  
+**Menge:** 2 Gurte; Shop: 1 Packung mit 5 Stück
 
-Befestigen das Gehäuse am Arm.
+Je 500 mm lang x 20 mm breit = 50 x 2 cm.
 
-Die Länge erst nach dem Armumfang wählen: 300 oder 500 mm. Zwei passende Gurte insgesamt, nicht beide Längen kaufen.
+Gewählt: ChiliTec 22936. Umfang über Öse und Klett einstellen; nicht als dehnbar einplanen. 20 mm ist die Breite. Endgültige Passung am Arm prüfen.
 
-[Produkt / Bezugsquelle](https://www.reichelt.de/de/de/shop/produkt/klettband_mit_schlinge_300_x_20_mm_blau-43258)
+[Produkt / Bezugsquelle](https://www.pollin.de/p/chilitec-klettband-set-mit-oese-50x2-cm-schwarz-5-stueck-512500)
 
 ### 13 - Weiche, nichtleitende Polsterung
 
-**Status:** LABORBESTAND PRÜFEN  
+**Status:** BENÖTIGT: NUR FEHLENDES KAUFEN  
 **Menge:** 104 x 77 x 2 mm + Akkupolster
 
 Macht die Auflage am Arm weicher und polstert den Akku.
@@ -165,51 +171,51 @@ Ein kleines Reststück genügt. Akkupolster im Modell 1,2 mm dick. Kein Material
 
 ### 14 - Sehr schmale Kabelbinder
 
-**Status:** PASSENDE BREITE PRÜFEN  
-**Menge:** 6-10 Stück, etwa 1,6 x 71 mm
+**Status:** VORHANDENE BINDER AUSMESSEN  
+**Menge:** 6-10 Stück; zuerst vorhandene verwenden
 
 Halten Leitungen und die kleinen Stromversorgungsplatinen fest.
 
-Die Modellkanäle sind 1,8 x 1,2 mm. Übliche 2,5-mm-Kabelbinder passen nicht. Keine ganze 100er-Packung erforderlich.
+Aktuelles Modell: Kanäle 1,8 x 1,2 mm, vorgesehen sind Binder ca. 1,6 x 71 mm. Breitere vorhandene Binder brauchen geänderte Kanäle; noch keine Packung bestellen.
 
 [Produkt / Bezugsquelle](https://www.bay-tec.de/bay-tec-shop20/Kabel-Stecker-Zubehoer/Befestigungen-Klettb-Velcro/Kabelbinder-Subminiatur-1-6-mm-x-71mm-schwarz-100-stk%3A%3A11916.html)
 
-## 5. Erst prüfen, dann festlegen
+## 5. Zusatzteile: klare Kaufentscheidung
 
-Im Entwurf vorgesehen oder bedingt erforderlich: kein ungeprüfter Einkaufsauftrag.
+Nr. 15 zurückstellen. Nr. 16 nur als Reserve. Nr. 17 nicht zusätzlich kaufen.
 
 ### 15 - PTC - zusätzliche Schutzkomponente
 
-**Status:** VOR KAUF TECHNISCH PRÜFEN  
-**Menge:** 1, nach Freigabe der Auslegung
+**Status:** VORERST NICHT KAUFEN  
+**Menge:** Vorerst 0 Stück bestellen
 
-Begrenzt bei starkem Überstrom durch Erwärmung den Strom.
+Zusätzliche Strombegrenzung; endgültige Auslegung noch offen.
 
-Im Entwurf: RUEF110, 1,1 A Haltestrom. Der Hardware-Verantwortliche muss Einschaltstrom und Temperaturabhängigkeit prüfen. Kein Ersatz für den Akkuschutz.
+RUEF110 (1,1 A Haltestrom / 2,2 A Auslösestrom) ist nur ein Entwurfskandidat. Nach Messung von Betriebsstrom und Erwärmung festlegen. Schutz und Schaltung bleiben vor Betrieb zu prüfen.
 
 [Produkt / Bezugsquelle](https://www.reichelt.de/de/de/shop/produkt/rueckstellende_sicherungen_2_2_a-242408)
 
 ### 16 - Kondensator - zusätzlicher Strompuffer
 
-**Status:** VOR KAUF TECHNISCH PRÜFEN  
-**Menge:** 1, nach Prüfung der Versorgung
+**Status:** OPTIONAL: RESERVE FÜR DEN TEST  
+**Menge:** Optional: 1 Stück; Shop verkauft 20 Stück
 
-Hilft, kurze Schwankungen der Versorgung abzufangen.
+Reserve für den Versorgungstest; kein pauschal notwendiges Hauptteil.
 
-Im Entwurf: 220 µF / 10 V, 5 x 11 mm. Bedarf und Befestigung beim Lasttest prüfen. Die verlinkte Seite ist ein Datenblatt, kein bestätigtes Verkaufsangebot.
+Gewählt als Reserve: 220 µF / 10 V, 5 x 11 mm. Bei Bedarf mitbestellen oder 1 Stück aus dem Labor nehmen. Einbau und Wirkung beim Test prüfen; Polarität beachten.
 
-[Produkt / Bezugsquelle](https://www.roboter-bausatz.de/datasheet/RBS18435.pdf)
+[Produkt / Bezugsquelle](https://www.roboter-bausatz.de/p/20x-elko-elektrolytkondensator-10v-220uf-5x11mm-radial)
 
-### 17 - RPROG - Widerstand auf der Ladeplatine
+### 17 - RPROG - bereits auf der Ladeplatine
 
-**Status:** NOCH NICHT FESTGELEGT  
-**Menge:** Nur falls zur Anpassung erforderlich
+**Status:** NICHT ZUSÄTZLICH KAUFEN  
+**Menge:** 0 zusätzliche Widerstände
 
-Bestimmt den Ladestrom der Ladeplatine.
+Der vorhandene Widerstand stellt den Ladestrom ein.
 
-Noch keinen konkreten Wert bestellen. Erst Akku-Ladestrom und tatsächlich gelieferten Lade-IC klären. 2,4 kOhm aus der alten Liste war nur ein Beispiel, keine allgemeine Vorgabe.
+Entscheidung: TP4056 mit werksseitig 1 A verwenden; RPROG bleibt unverändert. 2,4 kOhm nicht bestellen. Nur bei späterer Änderung des Ladestroms neu auswählen.
 
-[Produkt / Bezugsquelle](https://www.tme.eu/de/details/crcw06032k40fk/smd-widerstaende/vishay/crcw06032k40fkea/)
+[Produkt / Bezugsquelle](https://makeroo.de/products/3er-set-tp4056-5v-1a-usb-c-lademodul-18650-lithium-akkuladeboard-mit-schutzschaltung)
 
 ## Aus dem FabLab / vorhandene Ausstattung
 
@@ -229,7 +235,7 @@ Noch keinen konkreten Wert bestellen. Erst Akku-Ladestrom und tatsächlich gelie
 
 Der MT3608 bleibt eine mögliche spätere Wandlerlösung, ist aber kein direkter mechanischer Ersatz in diesem Gehäuse: Regelung auf 5 V, Versorgungstest und neue Halterung wären nötig. Der ursprüngliche SPDT-Schalter ist kein direkter Ersatz für den vorgesehenen DPDT. Deshalb stehen beide nicht als freigegebene Ersatzkäufe in der Liste.
 
-Vor der Bestellung klärt der Hardware-Verantwortliche insbesondere Akku-Ladestrom, Ladeplatinen-Ausführung und reale Platinenabmessungen. Die Liste ist eine verständliche Beschaffungsgrundlage, kein Nachweis eines getesteten Geräts.
+Gewählte Ladeauslegung: C9226 + geschützte TP4056-Platine mit 1 A; kein separater RPROG-Kauf. [Shamrock nennt für C9226 maximal 1 A](https://shamrock-modelbouw.nl/FliteZone-3.7-Volt-1000mAh-LiPo-Accu-JST-BEC/C9226); dies ist eine Händlerangabe, kein modellspezifisches Herstellerdatenblatt. Ladestrom und Erwärmung am realen Modul prüfen. Nur ausgeschaltet laden. PTC-Auslegung noch offen. Gehäuse einschließlich Akkuhalterung erst nach Vermessung und Passungsprobe fertigstellen. Die Liste belegt keine praktisch getestete Funktion.
 
 ## 6. Alternativen - nur als Ersatz
 
@@ -257,14 +263,14 @@ Nicht beide Pololu-Module bestellen. Gleicher Leiterplattenumriss, aber höhere 
 
 [Produkt / Bezugsquelle](https://botland.de/aufwarts-abwartswandler/21021-s13v15f5-aufwarts-abwartswandler-5-v-15-a-pololu-4084.html)
 
-### A3 - Klettgurte mit 500 mm Länge
+### A3 - Kürzere Klettgurte: 300 x 20 mm
 
-**Status:** ERSATZ FÜR DIE KÜRZEREN GURTE  
-**Menge:** Ersetzen die 300-mm-Ausführung von Teil 12
+**Status:** ERSATZ FÜR TEIL 12  
+**Menge:** 2 Gurte statt der 500-mm-Gurte von Teil 12
 
-Längere Gurte, falls die kürzere Ausführung am Arm nicht reicht.
+Nur wählen, wenn die kürzere Länge nachweislich reicht.
 
-Im verlinkten Shop ausdrücklich 500 x 20 mm auswählen. Auch hier insgesamt nur zwei Gurte.
+300 mm = 30 cm Länge; Breite weiterhin 20 mm = 2 cm. Arm, Gehäuse und Klettüberlappung berücksichtigen. Nicht zusätzlich zu Teil 12 kaufen.
 
-[Produkt / Bezugsquelle](https://www.gokarli.de/Klettband-mit-Oese-5er-Pack-Schwarz-Kabelbinder-Tragkraft-von-15-Kg-300-x-20-mm)
+[Produkt / Bezugsquelle](https://www.reichelt.de/de/de/shop/produkt/klettband_mit_schlinge_300_x_20_mm_blau-43258)
 
