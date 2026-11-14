@@ -25,9 +25,10 @@ Zuerst FitCoupon drucken und Bohrungen, Mutter und Gurt prüfen. Empfohlenes Sta
 
 ## Enthaltene Unterlagen
 
+- Für die Beschaffung zuerst `output/pdf/EINKAUFSLISTE_VISUELL_DE.pdf` öffnen: sechs Seiten mit Bildern, einfachen Erklärungen, Mengen und anklickbaren Bezugsquellen. Hauptteile, Labormaterial, offene Prüfpunkte und Alternativen sind getrennt; Alternativen stehen am Ende.
+- `EINKAUFSLISTE_DE.md` enthält dieselbe verständliche Gliederung in Textform. Nur fehlende und technisch freigegebene Teile beschaffen; ein Hauptteil und seine Alternative sind kein gemeinsamer Kauf.
 - `output/pdf/TinyML_Technikdokumentation_DE.pdf`: acht Seiten mit Abmessungen, Befestigungskoordinaten, Versorgungsschaltung, USB-Betriebsarten, Beschaffung, Montage und Prüfungen. Die längere deutsche Übersetzung wurde auf acht statt sieben Seiten verteilt.
-- `EINKAUFSLISTE_DE.md`: anklickbare Links zu deutschen Shops und deutschen Shopversionen internationaler Anbieter; Preise und angegebene Bestände mit Stand 14.11.2026. Es wurde nichts bestellt.
-- `content_de.json`: deutsche redaktionelle Quelldaten für PDF und Einkaufsliste.
+- `content_de.json`: deutsche redaktionelle Quelldaten der ursprünglichen Technikdokumentation; für die Beschaffung die neue visuelle Einkaufsliste verwenden.
 - `shopping_list.json`: Beschaffungsliste in strukturierter Form.
 - `previews/`: fünf neu gerenderte Abbildungen mit deutschen Beschriftungen.
 - `geometry_checks.json`: Zusammenhang, Geschlossenheit und Volumen der Drucknetze.

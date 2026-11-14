@@ -221,12 +221,4 @@ for label,url in DATA['sources']:
 c.save()
 with open(os.path.join(ROOT,'shopping_list.json'),'w',encoding='utf-8') as stream:
     json.dump(DATA,stream,ensure_ascii=False,indent=2)
-with open(os.path.join(ROOT,'EINKAUFSLISTE_DE.md'),'w',encoding='utf-8') as stream:
-    stream.write('# Beschaffung ESP32 TinyML P0.1\n\nProduktseitenstand: 14.11.2026. Preise inkl. MwSt., ohne Versand. Keine Bestellung ausgelöst. Angaben zur Lieferbarkeit können sich ändern.\n\n## Hauptkomponenten und Alternativen\n\n')
-    for item in DATA['core']:
-        stream.write('### '+item['id']+' '+item['name']+'\n\n['+item['decision']+']('+item['url']+') - '+item['qty']+'; '+item['price']+'. '+item['stock']+'.\n\n'+item['note']+'\n\n')
-    stream.write('## Zusätzlich erforderliche Teile\n\n')
-    for item in DATA['extras']:
-        stream.write('- ['+item['name']+']('+item['url']+') - '+item['qty']+'; '+item['price']+'. '+item['note']+'\n')
-    stream.write('\nZusätzlich '+ties['qty']+' ['+ties['name']+']('+ties['url']+') - '+ties['price']+'. Kanalquerschnitt 1,8 x 1,2 mm; übliche 2,5-mm-Kabelbinder passen nicht. [M3-Muttern](https://www.obi.de/p/6569826/lux-tools-sechskantmutter-m3-verzinkt-100-stueck).\n\nErforderlich: USB-A auf Micro-USB mit Datenübertragung, USB-A auf USB-C, 5-V-Quelle ab 1 A, nichtleitendes PETG, Lot, Flussmittel, Lötkolben, Multimeter und Messschieber. Zuerst Laborbestand prüfen.\n\nNicht für den gesamten Satz ist die Lieferbarkeit bestätigt: Pololu, die konkrete GY-521-Version, RPROG und einzelne Kleinteile vor dem Kauf abklären. Ersatz-Ladeplatinen erfordern einen mechanischen Abgleich.\n')
 print(out)
