@@ -1,0 +1,42 @@
+{
+  "Base": {
+    "non_manifold_edges": 0,
+    "connected_solids": 1,
+    "volume_mm3": 53691.57,
+    "dimensions_mm": [
+      112.0,
+      108.0,
+      26.0
+    ]
+  },
+  "Lid": {
+    "non_manifold_edges": 0,
+    "connected_solids": 1,
+    "volume_mm3": 22660.85,
+    "dimensions_mm": [
+      112.0,
+      86.0,
+      2.4
+    ]
+  },
+  "EdgeClamp": {
+    "non_manifold_edges": 0,
+    "connected_solids": 1,
+    "volume_mm3": 133.64,
+    "dimensions_mm": [
+      9.2,
+      6.4,
+      3.85
+    ]
+  },
+  "FitCoupon": {
+    "non_manifold_edges": 0,
+    "connected_solids": 1,
+    "volume_mm3": 4145.33,
+    "dimensions_mm": [
+      42.0,
+      28.0,
+      4.0
+    ]
+  }
+}

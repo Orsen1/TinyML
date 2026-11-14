@@ -1,0 +1,42 @@
+{
+  "Base.stl": {
+    "triangles": 9754,
+    "degenerate_triangles": 0,
+    "non_manifold_binary_edges": 0,
+    "dimensions_mm": [
+      112.0,
+      108.0,
+      26.0
+    ]
+  },
+  "EdgeClamp.stl": {
+    "triangles": 656,
+    "degenerate_triangles": 0,
+    "non_manifold_binary_edges": 0,
+    "dimensions_mm": [
+      9.200000762939453,
+      6.400001525878906,
+      3.8500003814697266
+    ]
+  },
+  "FitCoupon.stl": {
+    "triangles": 808,
+    "degenerate_triangles": 0,
+    "non_manifold_binary_edges": 0,
+    "dimensions_mm": [
+      42.0,
+      28.0,
+      4.0
+    ]
+  },
+  "Lid.stl": {
+    "triangles": 1700,
+    "degenerate_triangles": 0,
+    "non_manifold_binary_edges": 0,
+    "dimensions_mm": [
+      112.0,
+      86.0,
+      2.4000015258789062
+    ]
+  }
+}

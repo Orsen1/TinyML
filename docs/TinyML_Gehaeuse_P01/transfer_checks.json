@@ -1,0 +1,14 @@
+{
+  "pruefdatum": "2026-11-14",
+  "stl_identisch_zur_ausgangsversion": {
+    "Base.stl": true,
+    "EdgeClamp.stl": true,
+    "FitCoupon.stl": true,
+    "Lid.stl": true
+  },
+  "bestehende_docs_dateien_erhalten": [
+    "../architecture.drawio",
+    "../components.md",
+    "../research/"
+  ]
+}

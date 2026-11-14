@@ -1,0 +1,26 @@
+{
+  "method": "BVH-Vorpruefung mit anschliessender exakter boolescher Volumenpruefung; Grenzwert 0,05 mm3 fuer numerische Auflagekontakte. Kein Test realer Hardware.",
+  "base_vs_electronics_collisions": [],
+  "zero_volume_support_contacts": [
+    {
+      "object": "B01_ESP32_30pin_PCB_52x28p5_nominal",
+      "intersection_mm3": 0.0
+    },
+    {
+      "object": "B02_GY521_PCB_22x17_nominal",
+      "intersection_mm3": 0.0
+    },
+    {
+      "object": "B03_TP4056_USB_C_PCB_26x17",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "battery_top_clearance_to_lid_mm": 11.3,
+  "trimmed_header_bottom_to_floor_mm": 0.5,
+  "antenna_to_battery_foil_lateral_mm": 20,
+  "case_envelope_mm": [
+    112,
+    108,
+    28.4
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sprache": "Deutsch",
+  "szenen": [
+    "01 | Baugruppe - Deckel offen",
+    "02 | Gehaeuse geschlossen",
+    "03 | Explosionsdarstellung",
+    "04 | Pruefaufbau und Alternativen",
+    "05 | Druckteile - mm"
+  ],
+  "geometrie_unveraendert": true,
+  "mesh_sha256": "501a648f089bf80a007fd51b06dd74c7f2d835b9a03a21aba557591c878bf66d",
+  "speicherumfang": "Ausschliesslich die fuenf TinyML-Szenen und ihre Abhaengigkeiten"
+}
