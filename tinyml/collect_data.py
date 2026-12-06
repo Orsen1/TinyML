@@ -36,7 +36,8 @@ def process_data(i, folder_name, file_name):
     save_data(measurement_data, folder_name, file_name)
 
 def main():
-    process_data(100, "right", "gesture")
+    for i in range(1, 10):
+        process_data(50, "none", "gesture")
 
 
 if __name__ == "__main__":
